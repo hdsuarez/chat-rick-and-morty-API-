@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ========================================= -->
+    <!-- CONFIGURACIÓN BÁSICA DEL DOCUMENTO HTML -->
+    <!-- ========================================= -->
+
+    <!-- Define la codificación de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Hace que el diseño sea responsivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña -->
+    <title>Chat Rick and Morty API</title>
+
+    <!-- Enlazamos el archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- ESTRUCTURA PRINCIPAL DEL CHAT -->
+    <!-- ========================================= -->
+
+    <div class="chat-container">
+
+        <!-- Encabezado del chat -->
+        <div class="chat-header">
+            Rick and Morty API Chat
+        </div>
+
+        <!-- Contenedor donde se muestran los mensajes -->
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <!-- Área donde el usuario escribe -->
+        <div class="chat-input">
+            <!-- Input de texto -->
+            <input 
+                type="text" 
+                id="userInput" 
+                placeholder="Escribe un personaje..."
+            >
+
+            <!-- Botón para enviar el mensaje -->
+            <button id="sendBtn">Enviar</button>
+        </div>
+    </div>
+
+    <!-- Enlazamos el archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>

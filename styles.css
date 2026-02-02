@@ -1,0 +1,117 @@
+/* ========================================= */
+/* ESTILOS GENERALES Y RESET */
+/* ========================================= */
+
+/* Eliminamos estilos por defecto del navegador */
+* {
+    margin: 0; /* Quita márgenes */
+    padding: 0; /* Quita rellenos */
+    box-sizing: border-box; /* Incluye padding y borde en el tamaño */
+    font-family: Arial, sans-serif; /* Fuente legible */
+}
+
+/* Estilos generales del body */
+body {
+    background-color: #1e1e2f; /* Fondo oscuro */
+    display: flex; /* Flexbox */
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    height: 100vh; /* Altura total de la pantalla */
+}
+
+/* ========================================= */
+/* CONTENEDOR PRINCIPAL DEL CHAT */
+/* ========================================= */
+
+.chat-container {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    max-width: 420px; /* Ancho máximo */
+    height: 90vh; /* Altura del chat */
+    background-color: #2a2a40; /* Fondo del chat */
+    border-radius: 10px; /* Bordes redondeados */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Elementos en columna */
+    overflow: hidden; /* Oculta desbordes */
+}
+
+/* ========================================= */
+/* ENCABEZADO */
+/* ========================================= */
+
+.chat-header {
+    background-color: #00b5cc; /* Color principal */
+    color: white; /* Texto blanco */
+    padding: 15px; /* Espaciado interno */
+    text-align: center; /* Texto centrado */
+    font-weight: bold; /* Negrita */
+}
+
+/* ========================================= */
+/* ÁREA DE MENSAJES */
+/* ========================================= */
+
+.chat-messages {
+    flex: 1; /* Ocupa todo el espacio disponible */
+    padding: 15px; /* Espaciado interno */
+    overflow-y: auto; /* Scroll vertical */
+}
+
+/* Estilo base de los mensajes */
+.message {
+    margin-bottom: 15px; /* Separación */
+    padding: 10px; /* Espaciado interno */
+    border-radius: 8px; /* Bordes redondeados */
+    max-width: 85%; /* Ancho máximo */
+    line-height: 1.4; /* Altura de línea */
+}
+
+/* Mensajes del usuario */
+.user {
+    background-color: #4caf50; /* Verde */
+    color: white; /* Texto blanco */
+    align-self: flex-end; /* A la derecha */
+}
+
+/* Mensajes del bot */
+.bot {
+    background-color: #444; /* Gris oscuro */
+    color: white; /* Texto blanco */
+    align-self: flex-start; /* A la izquierda */
+}
+
+/* Imagen del personaje */
+.bot img {
+    width: 100%; /* Imagen responsiva */
+    border-radius: 8px; /* Bordes redondeados */
+    margin-top: 10px; /* Espacio superior */
+}
+
+/* ========================================= */
+/* INPUT Y BOTÓN */
+/* ========================================= */
+
+.chat-input {
+    display: flex; /* Input y botón en fila */
+    padding: 10px; /* Espaciado interno */
+    background-color: #1f1f30; /* Fondo */
+}
+
+/* Campo de texto */
+.chat-input input {
+    flex: 1; /* Ocupa el espacio disponible */
+    padding: 10px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    outline: none; /* Sin borde azul */
+}
+
+/* Botón */
+.chat-input button {
+    margin-left: 10px; /* Separación del input */
+    padding: 10px 15px; /* Tamaño */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    background-color: #00b5cc; /* Color principal */
+    color: white; /* Texto blanco */
+    cursor: pointer; /* Mano al pasar */
+}
